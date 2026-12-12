@@ -1,0 +1,7 @@
+step,members,activity_rows,members_removed,rows_removed
+Raw data,16737,392936,0,0
+Drop exact duplicate rows,16737,391014,0,1922
+Exclude members with conflicting monthly records,16602,385890,135,5124
+Exclude members cancelled before 2017,15686,363906,916,21984
+Restrict activity to each member's window,15686,304448,0,59458
+Exclude members with zero flights in window,15032,297502,654,6946
